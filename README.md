@@ -1,131 +1,109 @@
 <div align="center">
 
-<!-- Animated pastel wave banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9f0e1,30:d8ccf5,60:b5ead7,100:cdb4db&height=220&section=header&text=Emaan%20Fatima&fontSize=65&fontColor=5a4a6b&animation=fadeIn&fontAlignY=38&desc=✦%20AI%20Engineer%20in%20the%20Making%20✦%20Builder%20✦%20Creator%20✦&descAlignY=58&descSize=17&descColor=7a9e8e" />
+<a href="https://emaans101.github.io/emaan_portfolio/"><img src="assets/hero.svg" width="556" alt="emaan. Curiosity in motion. AI and Data Science student in Dubai, working on Physical AI, robotics, research and startups." /></a>
+<a href="https://emaans101.github.io/emaan_portfolio/#about"><img src="assets/portrait.webp" width="244" alt="Portrait of Emaan Fatima" /></a>
 
-<br/>
-
-<!-- Soft pastel typing animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=24&duration=3000&pause=800&color=9B7FBF&center=true&vCenter=true&width=650&height=55&lines=Consistency+is+Key+🔑;Future+AI+Engineer+🤖;Art+%2B+Code+%3D+My+Universe+🎨;Building+One+Commit+at+a+Time+🌱;Turning+Ideas+into+Reality+✨" alt="Typing SVG" />
-
-<br/><br/>
-
-<!-- Trophy row -->
-[![trophy](https://github-profile-trophy.vercel.app/?username=emaans101&theme=algolia&column=7&margin-w=8&margin-h=8&no-bg=true&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
+<a href="https://emaans101.github.io/emaan_portfolio/"><img src="assets/btn-portfolio.svg" height="40" alt="See my portfolio" /></a>
+<a href="https://www.linkedin.com/in/emaan-fatima-798229334/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="mailto:emaansfatima1@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email me" /></a>
+<a href="https://www.linkedin.com/company/network-i-app/posts/"><img src="assets/btn-network-i.svg" height="40" alt="Network.I" /></a>
 
 </div>
 
----
+I'm Emaan, a second-year **AI and Data Science** student at Middlesex University Dubai. I'm most interested in **Physical AI**: robots that sense, decide and move. I build them, research them, lead student communities around them, and I'm designing a startup along the way.
+
+## My year, win by win
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
+<a href="https://emaans101.github.io/emaan_portfolio/#pickerbot"><img src="assets/win-pickerbot.webp" width="400" alt="1st place: PickerBot, Group Build category, Cyberwave Builders Program" /></a>
+<a href="https://emaans101.github.io/emaan_portfolio/#pickerbot"><img src="assets/win-pickerbot-photo.webp" width="400" alt="Presenting PickerBot at Middlesex University Dubai" /></a>
+<a href="https://emaans101.github.io/emaan_portfolio/#rta-pulse"><img src="assets/win-rta-pulse.webp" width="400" alt="3rd place: RTA Pulse, RTA Future Move Hackathon" /></a>
+<a href="https://emaans101.github.io/emaan_portfolio/#ayn"><img src="assets/win-ayn.webp" width="400" alt="Top 7: Ayn, Meta Wearables Studio, presented at GITEX Global" /></a>
+<a href="https://emaans101.github.io/emaan_portfolio/#aquagrid"><img src="assets/win-aquagrid.webp" width="400" alt="Top 5: AquaGrid, Green Campus Competition" /></a>
+<a href="https://emaans101.github.io/emaan_portfolio/#learnova"><img src="assets/win-learnova.webp" width="400" alt="Semi-final: Learnova AI, Safe AI Cup 2026" /></a>
 
 </div>
 
----
+| Project | What it does | Result |
+| :-- | :-- | :-- |
+| **[PickerBot](https://emaans101.github.io/emaan_portfolio/#pickerbot)** | An SO-101 robotic arm, trained to recognise Arduino parts and pack them into a kit. I led the team. | 1st place, Group Build, in a programme of 100+ developers |
+| **[RTA Pulse](https://emaans101.github.io/emaan_portfolio/#rta-pulse)** | Predicts bus delays and tests schedule changes before a single bus moves. Built with Dataiku. | 3rd place of 7 teams |
+| **[Ayn](https://emaans101.github.io/emaan_portfolio/#ayn)** | Helps people with low vision do everyday tasks, on Ray-Ban Meta glasses. | Top 7, Cohort 1 |
+| **[AquaGrid](https://emaans101.github.io/emaan_portfolio/#aquagrid)** | AI-monitored aquaponics that turns cafeteria scraps into fresh food. | Top 5 of about 80 teams |
+| **[Learnova AI](https://emaans101.github.io/emaan_portfolio/#learnova)** | An adaptive learning engine that adjusts to how each student learns. I led the team. | Semi-finalist |
+
+## What I'm working on now
 
 <div align="center">
 
-## 🌸 `whoami`
+<a href="https://emaans101.github.io/emaan_portfolio/#quadruped"><img src="assets/now-quadruped.webp" width="400" alt="Research: autonomous navigation with a quadruped robot at STARS Lab" /></a>
+<a href="https://emaans101.github.io/emaan_portfolio/#startup"><img src="assets/now-network-i.webp" width="400" alt="Startup: Network.I, where I am Chief Design Officer" /></a>
 
 </div>
+
+- **Founding President**, Odoo Tech Club
+- **University Chapter Lead**, Cyberwave at Middlesex University Dubai
+- **Vice President**, Middlesex Innovation Hub
+- **Events Coordinator**, MDX Computing Society
+- **Student Research Assistant**, STARS Lab
+- **Student Learning Assistant**, Middlesex University Dubai
+
+## Code to explore
+
+| Repository | What's inside |
+| :-- | :-- |
+| **[SO-101 Voice Command SDK](https://github.com/emaans101/cyberwave_S0101_voice_commad_SDK)** | Control a robotic arm with natural-language commands, in simulation or on real hardware, with an overhead camera for vision |
+| **[Learnova AI](https://github.com/emaans101/Learnova-AI)** | A classroom AI prototype with a student mode, a teacher dashboard and privacy-conscious alerts |
+| **[Multi-Domain Intelligence Platform](https://github.com/emaans101/Multi-Domain-Intelligence-Platform)** | A Streamlit web app with secure sign-in, in Python |
+| **[Object detection](https://github.com/emaans101/Learning-Object-Detetection-)** | Shape detection with Python and OpenCV |
+| **[My portfolio](https://github.com/emaans101/emaan_portfolio)** | Plain HTML, CSS and JavaScript, no libraries |
+
+## My toolkit
+
+<div align="center">
+
+<img src="assets/skills-programming.webp" width="264" alt="Programming: Python, C++, C, R, SQL" />
+<img src="assets/skills-robotics.webp" width="264" alt="Robotics and vision: ROS 2, Gazebo, OpenCV" />
+<img src="assets/skills-ai.webp" width="264" alt="AI and data: Gemini API, Neo4j, Dataiku" />
+<img src="assets/skills-web.webp" width="264" alt="Web: HTML, CSS, JavaScript, Flask" />
+<img src="assets/skills-design.webp" width="264" alt="Design and business: Figma, Canva, Photoshop, Lovable, Odoo" />
+<img src="assets/skills-workflow.webp" width="264" alt="Workflow: Git, GitHub, VS Code" />
+
+</div>
+
+## `whoami`
 
 ```python
 class EmaanFatima:
+    role       = "BSc Honours AI and Data Science student"
+    university = "Middlesex University Dubai"
+    passions   = ["Physical AI", "Robotics", "Machine learning",
+                  "Research", "Entrepreneurship", "Design"]
 
-    name        = "Emaan Fatima"
-    role        = "AI & Data Science Student 🎓"
-    university  = "Middlesex University Dubai 🇦🇪"
+    studying   = ["Data structures and algorithms", "AI fundamentals",
+                  "Advanced Python", "Space and time complexity"]
 
-    passions    = ["Artificial Intelligence 🤖", "Creative Coding 💻",
-                   "Data Science 📊",  "Design 🎨", "Self-Growth 🌱"]
+    def away_from_the_lab(self):
+        return ["travelling", "meeting people from different cultures", "the gym"]
 
-    currently   = {
-        "studying"  : ["Data Structures & Algorithms", "AI Fundamentals",
-                       "Advanced Python", "Space & Time Complexity"],
-        "building"  : "Projects that merge creativity with technology 🛠️",
-        "reading"   : "Anything about AI, the future, and human potential 📚"
-    }
-
+    def next_step(self):
+        return "Go deeper into Physical AI, then build a business of my own"
 ```
 
----
-
-## 🛠️ Languages & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,javascript,html,css,git,github,vscode&theme=light&perline=8" height="52"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-★★★★★-b5ead7?style=flat-square&labelColor=f0faf5&color=8ecfb5)
-![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-★★★★☆-cdb4db?style=flat-square&labelColor=f5f0fa&color=b89fd4)
-![JavaScript](https://img.shields.io/badge/JavaScript-★★★☆☆-ffd6e7?style=flat-square&labelColor=fff0f5&color=f4a7c0)
-![C++](https://img.shields.io/badge/C++-★★★☆☆-d8e4f5?style=flat-square&labelColor=f0f3fa&color=93b4e8)
-![Git](https://img.shields.io/badge/Git-★★★★☆-fce4a8?style=flat-square&labelColor=fdfaf0&color=e8c96a)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=emaans101&show_icons=true&theme=calm&include_all_commits=true&count_private=true&hide_border=true&bg_color=f7f3ff&title_color=9b7fbf&icon_color=8ecfb5&text_color=5a4a6b"/>
-&nbsp;
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emaans101&layout=compact&theme=calm&hide_border=true&bg_color=f3fff8&title_color=7ab89e&text_color=3d6b57"/>
-
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=emaans101&theme=calm&hide_border=true&background=FFF3FF&stroke=CDB4DB&ring=8ECFB5&fire=F4A7C0&currStreakLabel=9B7FBF&sideLabels=9B7FBF&dates=5a4a6b&currStreakNum=5a4a6b&sideNums=5a4a6b)
-
-</div>
-
-## 🐍 Contribution Snake
+## A year of commits
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emaans101/emaans101/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/emaans101/emaans101/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/emaans101/emaans101/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/emaans101/emaans101/output/github-contribution-grid-snake.svg" width="800" alt="A purple snake eating its way through my GitHub contribution graph" />
 </picture>
 
-> 💡 *To enable the snake animation, add the [GitHub Actions workflow](https://github.com/Platane/snk) to your profile repo!*
+<br /><br />
 
-</div>
+I'm always open to research, collaboration and conversations about the future of AI. **[Say hello](mailto:emaansfatima1@gmail.com)**, I'd love to hear what you're working on.
 
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/✉️%20Email-EF434%40live.mdx.ac.uk-cdb4db?style=for-the-badge&labelColor=f5f0ff&color=cdb4db)](mailto:EF434@live.mdx.ac.uk)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/🐙%20GitHub-emaans101-b5ead7?style=for-the-badge&labelColor=f0faf5&color=8ecfb5)](https://github.com/emaans101)
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=emaans101&color=cdb4db&style=for-the-badge&label=✨+PROFILE+VIEWS)
-
-</div>
-
----
-
-<div align="center">
-
-*"Challenges are opportunities for growth."* 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:cdb4db,30:b5ead7,60:d8ccf5,100:c9f0e1&height=120&section=footer" />
+<img src="assets/footer.svg" width="808" alt="Challenges are opportunities for growth. Emaan" />
 
 </div>
