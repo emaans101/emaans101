@@ -1,26 +1,41 @@
 name: Generate Snake Animation
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
 
+# Lets the job save the finished animation to the "output" branch
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
       - name: Generate snake
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: emaans101
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake.svg?color_snake=#753bc3&color_dots=#ebe4f7,#d9c5fa,#bc9af4,#9562dc,#5b2a9d
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#f7f3ff&color_dots=#201031,#4a2478,#753bc3,#9c6ae6,#bc9af4
 
-      - name: Push output
-        uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Save to the output branch
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update contribution snake"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
